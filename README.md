@@ -4,7 +4,7 @@ Static host for the SkynetLabs **Solo AI Agency Kit** lead magnet — an A4 prin
 
 ## Status
 
-Last reviewed: October 2026 · release v2026.10
+Last reviewed: November 2026 · release v2026.11
 
 ## Contents
 
